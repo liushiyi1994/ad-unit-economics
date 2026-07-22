@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 
 
 DEFAULT_BASE_URL = "https://nb-ad-manager.free.beeceptor.com"
-USER_AGENT = "newsbreak-unit-economics-takehome/1.0"
+USER_AGENT = "ad-unit-economics-takehome/1.0"
 
 
 @dataclass(frozen=True)

@@ -4,7 +4,7 @@ import "./globals.css";
 const title = "Unit Economics Command Center";
 const description =
   "A transparent growth intelligence workflow for paid-ad unit economics, recommendations, and verified actions.";
-const siteUrl = "https://liushiyi1994.github.io/newsbreak-ad-unit-economics";
+const siteUrl = "https://liushiyi1994.github.io/ad-unit-economics";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
