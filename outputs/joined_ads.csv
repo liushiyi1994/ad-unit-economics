@@ -1,0 +1,5 @@
+campaign_id,campaign_name,country,device_os,ad_id,ad_name,ad_status,total_spend_usd,api_installs,activity_users,active_user_days,window_revenue_usd
+camp_us_ios_01,US_iOS_Performance_Group,US,iOS,ad_101,US_iOS_Core_Broad,ACTIVE,650.0,450,450,3215,427.5539
+camp_us_ios_01,US_iOS_Performance_Group,US,iOS,ad_102,US_iOS_Lookalike_HighValue,ACTIVE,180.0,120,120,1011,223.1751
+camp_global_test_02,Global_Multi_Testing_Group,JP_UK,Android_iOS,ad_103,JP_Android_Broad_Fatigue,ACTIVE,850.0,300,300,1230,62.6094
+camp_global_test_02,Global_Multi_Testing_Group,JP_UK,Android_iOS,ad_104,UK_iOS_ColdStart_NewCreative,ACTIVE,45.0,25,25,132,12.2019

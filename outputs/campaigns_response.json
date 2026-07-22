@@ -1,0 +1,140 @@
+{
+  "code": 200,
+  "message": "success",
+  "data": [
+    {
+      "campaign_id": "camp_us_ios_01",
+      "campaign_name": "US_iOS_Performance_Group",
+      "status": "ACTIVE",
+      "country": "US",
+      "device_os": "iOS",
+      "ads": [
+        {
+          "ad_id": "ad_101",
+          "ad_name": "US_iOS_Core_Broad",
+          "status": "ACTIVE",
+          "total_spend": 650.0,
+          "daily_stats": [
+            {
+              "date": "2026-07-18",
+              "spend": 200.0,
+              "impressions": 25000,
+              "clicks": 1000,
+              "installs": 150
+            },
+            {
+              "date": "2026-07-19",
+              "spend": 220.0,
+              "impressions": 28000,
+              "clicks": 1100,
+              "installs": 160
+            },
+            {
+              "date": "2026-07-20",
+              "spend": 230.0,
+              "impressions": 32000,
+              "clicks": 1100,
+              "installs": 140
+            }
+          ]
+        },
+        {
+          "ad_id": "ad_102",
+          "ad_name": "US_iOS_Lookalike_HighValue",
+          "status": "ACTIVE",
+          "total_spend": 180.0,
+          "daily_stats": [
+            {
+              "date": "2026-07-18",
+              "spend": 50.0,
+              "impressions": 6000,
+              "clicks": 280,
+              "installs": 35
+            },
+            {
+              "date": "2026-07-19",
+              "spend": 65.0,
+              "impressions": 7000,
+              "clicks": 320,
+              "installs": 42
+            },
+            {
+              "date": "2026-07-20",
+              "spend": 65.0,
+              "impressions": 7000,
+              "clicks": 350,
+              "installs": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "campaign_id": "camp_global_test_02",
+      "campaign_name": "Global_Multi_Testing_Group",
+      "status": "ACTIVE",
+      "country": "JP_UK",
+      "device_os": "Android_iOS",
+      "ads": [
+        {
+          "ad_id": "ad_103",
+          "ad_name": "JP_Android_Broad_Fatigue",
+          "status": "ACTIVE",
+          "total_spend": 850.0,
+          "daily_stats": [
+            {
+              "date": "2026-07-18",
+              "spend": 250.0,
+              "impressions": 40000,
+              "clicks": 1800,
+              "installs": 130
+            },
+            {
+              "date": "2026-07-19",
+              "spend": 300.0,
+              "impressions": 40000,
+              "clicks": 1300,
+              "installs": 90
+            },
+            {
+              "date": "2026-07-20",
+              "spend": 300.0,
+              "impressions": 40000,
+              "clicks": 1000,
+              "installs": 80
+            }
+          ]
+        },
+        {
+          "ad_id": "ad_104",
+          "ad_name": "UK_iOS_ColdStart_NewCreative",
+          "status": "ACTIVE",
+          "total_spend": 45.0,
+          "daily_stats": [
+            {
+              "date": "2026-07-18",
+              "spend": 10.0,
+              "impressions": 1200,
+              "clicks": 40,
+              "installs": 5
+            },
+            {
+              "date": "2026-07-19",
+              "spend": 15.0,
+              "impressions": 1800,
+              "clicks": 60,
+              "installs": 8
+            },
+            {
+              "date": "2026-07-20",
+              "spend": 20.0,
+              "impressions": 2000,
+              "clicks": 80,
+              "installs": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "activity_rows": 5588,
+  "unique_users": 895,
+  "observation_start": "2026-07-18",
+  "observation_end": "2026-08-21",
+  "duplicate_user_days": 0,
+  "all_install_counts_reconciled": true,
+  "all_cohorts_observable_through_d30": true
+}

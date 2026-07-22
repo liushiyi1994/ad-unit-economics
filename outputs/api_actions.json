@@ -1,0 +1,54 @@
+[
+  {
+    "executed_at_utc": "2026-07-22T21:49:15Z",
+    "request": {
+      "method": "PATCH",
+      "url": "https://nb-ad-manager.free.beeceptor.com/api/v1/campaigns/ad_102",
+      "body": {
+        "action": "SCALE_UP",
+        "reason": "Scale: 35-day LTV/eCAC 1.240x, D7 retention 31.7%, ARPDAU $0.221; increase 20% with monitoring guardrails.",
+        "adjustment_percentage": 20
+      }
+    },
+    "response": {
+      "http_status": 200,
+      "body": {
+        "code": 200,
+        "status": "success",
+        "message": "Action executed successfully",
+        "data": {
+          "ad_id": "ad_102",
+          "executed_action": "SCALE_UP",
+          "reason": "Scale: 35-day LTV/eCAC 1.240x, D7 retention 31.7%, ARPDAU $0.221; increase 20% with monitoring guardrails.",
+          "timestamp": "2026-07-22T21:49:15Z"
+        }
+      }
+    }
+  },
+  {
+    "executed_at_utc": "2026-07-22T21:49:15Z",
+    "request": {
+      "method": "PATCH",
+      "url": "https://nb-ad-manager.free.beeceptor.com/api/v1/campaigns/ad_103",
+      "body": {
+        "action": "PAUSE",
+        "reason": "Pause: 35-day LTV/eCAC 0.074x, D7 retention 9.0%, ARPDAU $0.051; redeploy spend to higher-quality inventory.",
+        "adjustment_percentage": 0
+      }
+    },
+    "response": {
+      "http_status": 200,
+      "body": {
+        "code": 200,
+        "status": "success",
+        "message": "Action executed successfully",
+        "data": {
+          "ad_id": "ad_103",
+          "executed_action": "PAUSE",
+          "reason": "Pause: 35-day LTV/eCAC 0.074x, D7 retention 9.0%, ARPDAU $0.051; redeploy spend to higher-quality inventory.",
+          "timestamp": "2026-07-22T21:49:15Z"
+        }
+      }
+    }
+  }
+]

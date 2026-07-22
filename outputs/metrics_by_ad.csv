@@ -1,0 +1,5 @@
+campaign_id,campaign_name,country,device_os,ad_id,ad_name,ad_status,spend_usd,installs,activity_users,active_user_days,window_revenue_usd,ecac_usd,windowed_ltv_usd,ltv_ecac_ratio,avg_active_days,arpdau_usd,retention_d1,retention_d7,retention_d14,retention_d30
+camp_us_ios_01,US_iOS_Performance_Group,US,iOS,ad_102,US_iOS_Lookalike_HighValue,ACTIVE,180.0,120,120,1011,223.1751,1.5,1.859792,1.239862,8.425,0.220747,0.5,0.316667,0.183333,0.216667
+camp_us_ios_01,US_iOS_Performance_Group,US,iOS,ad_101,US_iOS_Core_Broad,ACTIVE,650.0,450,450,3215,427.5539,1.444444,0.95012,0.657775,7.144444,0.132987,0.42,0.211111,0.164444,0.113333
+camp_global_test_02,Global_Multi_Testing_Group,JP_UK,Android_iOS,ad_104,UK_iOS_ColdStart_NewCreative,ACTIVE,45.0,25,25,132,12.2019,1.8,0.488076,0.271153,5.28,0.092439,0.32,0.2,0.16,0.12
+camp_global_test_02,Global_Multi_Testing_Group,JP_UK,Android_iOS,ad_103,JP_Android_Broad_Fatigue,ACTIVE,850.0,300,300,1230,62.6094,2.833333,0.208698,0.073658,4.1,0.050902,0.29,0.09,0.076667,0.06

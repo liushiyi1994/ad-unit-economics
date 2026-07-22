@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 1,
+    "campaign_id": "camp_us_ios_01",
+    "ad_id": "ad_102",
+    "ad_name": "US_iOS_Lookalike_HighValue",
+    "decision": "SCALE",
+    "api_action": "SCALE_UP",
+    "adjustment_percentage": 20,
+    "reason": "Only ad above 1.0x windowed payback (1.240x), with D7 retention 31.7% and ARPDAU $0.221.",
+    "ltv_ecac_ratio": 1.2398616666666666,
+    "installs": 120
+  },
+  {
+    "rank": 2,
+    "campaign_id": "camp_us_ios_01",
+    "ad_id": "ad_101",
+    "ad_name": "US_iOS_Core_Broad",
+    "decision": "HOLD",
+    "api_action": null,
+    "adjustment_percentage": null,
+    "reason": "Below 35-day payback (0.658x) but not a clear cut; hold spend while measuring the longer revenue tail.",
+    "ltv_ecac_ratio": 0.6577752307692307,
+    "installs": 450
+  },
+  {
+    "rank": 3,
+    "campaign_id": "camp_global_test_02",
+    "ad_id": "ad_104",
+    "ad_name": "UK_iOS_ColdStart_NewCreative",
+    "decision": "HOLD",
+    "api_action": null,
+    "adjustment_percentage": null,
+    "reason": "Directional result is below payback (0.271x), but the sample is only 25 installs; keep the test capped while more mature cohorts accumulate.",
+    "ltv_ecac_ratio": 0.27115333333333336,
+    "installs": 25
+  },
+  {
+    "rank": 4,
+    "campaign_id": "camp_global_test_02",
+    "ad_id": "ad_103",
+    "ad_name": "JP_Android_Broad_Fatigue",
+    "decision": "CUT",
+    "api_action": "PAUSE",
+    "adjustment_percentage": 0,
+    "reason": "Severely negative windowed economics (0.074x) across 300 installs, with D7 retention 9.0% and ARPDAU $0.051.",
+    "ltv_ecac_ratio": 0.07365811764705882,
+    "installs": 300
+  }
+]
