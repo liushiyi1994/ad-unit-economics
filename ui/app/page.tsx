@@ -229,13 +229,10 @@ export default function Home() {
     () => (filter === "all" ? ads : ads.filter((ad) => ad.type === filter)),
     [filter],
   );
-  const selectedAd = ads.find((ad) => ad.id === selectedId) ?? ads[0];
-
-  useEffect(() => {
-    if (!visibleAds.some((ad) => ad.id === selectedId)) {
-      setSelectedId(visibleAds[0]?.id ?? ads[0].id);
-    }
-  }, [selectedId, visibleAds]);
+  const displayedSelectedId = visibleAds.some((ad) => ad.id === selectedId)
+    ? selectedId
+    : (visibleAds[0]?.id ?? ads[0].id);
+  const selectedAd = ads.find((ad) => ad.id === displayedSelectedId) ?? ads[0];
 
   useEffect(
     () => () => {
@@ -392,7 +389,7 @@ export default function Home() {
                   <tbody>
                     {visibleAds.map((ad) => (
                       <tr
-                        className={ad.id === selectedId ? "is-selected" : ""}
+                        className={ad.id === displayedSelectedId ? "is-selected" : ""}
                         key={ad.id}
                         onClick={() => setSelectedId(ad.id)}
                         onKeyDown={(event) => {
