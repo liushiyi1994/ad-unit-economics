@@ -83,5 +83,4 @@ tests/                       # offline regression tests
 outputs/                     # committed metrics, recommendation, and API evidence
 ui/                          # interactive interview dashboard
 fake_active_users.csv        # provided source data
-Ad_UnitEconomics_TakeHome.md # provided assignment brief
 ```
