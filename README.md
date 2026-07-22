@@ -15,6 +15,8 @@ The LTV here is revenue observed during the 35-day calendar window, not full lif
 
 The optional interview demo lives in [`ui/`](ui/). It turns the validated snapshot into a desktop-first command center with decision filters, selected-ad rationale, retention and ARPDAU comparisons, a replayable agent workflow, and expandable API request/response evidence.
 
+**Live demo:** [liushiyi1994.github.io/newsbreak-ad-unit-economics](https://liushiyi1994.github.io/newsbreak-ad-unit-economics/)
+
 ```bash
 cd ui
 npm install
