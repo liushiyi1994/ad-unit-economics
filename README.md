@@ -11,6 +11,18 @@ Reproducible take-home submission joining Ad Manager spend/install data to 5,588
 
 The LTV here is revenue observed during the 35-day calendar window, not full lifetime value. See [the one-page recommendation](outputs/recommendation.md) for decision logic and caveats.
 
+## Interactive UI
+
+The optional interview demo lives in [`ui/`](ui/). It turns the validated snapshot into a desktop-first command center with decision filters, selected-ad rationale, retention and ARPDAU comparisons, a replayable agent workflow, and expandable API request/response evidence.
+
+```bash
+cd ui
+npm install
+npm run dev
+```
+
+The replay is intentionally read-only and never sends additional PATCH requests. Run `npm test` inside `ui/` to build and verify the rendered dashboard.
+
 ## Run locally
 
 Requires Python 3.10+ and no third-party packages.
@@ -67,6 +79,7 @@ The decision heuristic is intentionally simple and reviewable: Scale at >=1.0x o
 unit_economics/              # API client, calculations, decisions, reporting, CLI
 tests/                       # offline regression tests
 outputs/                     # committed metrics, recommendation, and API evidence
+ui/                          # interactive interview dashboard
 fake_active_users.csv        # provided source data
 Ad_UnitEconomics_TakeHome.md # provided assignment brief
 ```

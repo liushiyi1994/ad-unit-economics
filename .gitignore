@@ -6,4 +6,6 @@ venv/
 .pytest_cache/
 *.egg-info/
 build/
+!ui/build/
+!ui/build/**
 dist/
